@@ -1,0 +1,7 @@
+# Preserve the portable files byte for byte on Windows.
+*.html -text
+edf6-plan-*.cjs -text
+EDF6_Map_Viewer_*.md -text
+LICENSE -text
+README.md text eol=lf
+test/*.cjs text eol=lf

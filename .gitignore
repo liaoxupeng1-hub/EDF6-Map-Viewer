@@ -1,0 +1,20 @@
+# Local game data and mission exports
+*.[cC][pP][kK]
+*.[rR][aA][bB]
+*.[rR][mM][pP][aA]
+*.[hH][kK][tT]
+*.[mM][aA][cC]
+*.[mM][aA][dD]
+*.[aA][cC]
+*.[bB][vV][mM]
+*.[sS][gG][oO]
+*.zip
+context.json
+plan.json
+preview.json
+node_modules/
+*.log
+.env
+.env.*
+Thumbs.db
+.DS_Store
